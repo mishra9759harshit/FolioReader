@@ -1,0 +1,104 @@
+{
+  "app": "FolioReader",
+  "versionName": "1.0.0",
+  "packageId": "com.folioreader.folio_reader",
+  "minSdk": 26,
+  "targetSdk": 35,
+  "minAndroidVersion": "8.0",
+  "aab": {
+    "filename": "app-release.aab",
+    "publicPath": "/app-release.aab",
+    "downloadPath": "/aab",
+    "apiDownloadPath": "/api/download?type=aab",
+    "sizeBytes": 45242165,
+    "sizeMb": 43.15,
+    "sha256": "fe24dbcc22ec434b27038b9954e76c84839733bd4820d393a6391137da5760cd"
+  },
+  "versionTiers": [
+    {
+      "id": "android-13-15",
+      "title": "Android 13 \u2013 15",
+      "apiRange": "API 33 \u2013 35",
+      "minSdk": 33,
+      "maxSdk": 35,
+      "defaultAbi": "arm64-v8a",
+      "summary": "Scoped READ_MEDIA permissions, foreground dataSync service & 64-bit ART.",
+      "supportedAbis": [
+        "arm64-v8a",
+        "x86_64"
+      ]
+    },
+    {
+      "id": "android-10-12",
+      "title": "Android 10 \u2013 12",
+      "apiRange": "API 29 \u2013 32",
+      "minSdk": 29,
+      "maxSdk": 32,
+      "defaultAbi": "arm64-v8a",
+      "summary": "Scoped storage transition with UsageStats App Lock overlay & WorkManager sync.",
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86_64"
+      ]
+    },
+    {
+      "id": "android-8-9",
+      "title": "Android 8.0 \u2013 9",
+      "apiRange": "API 26 \u2013 28",
+      "minSdk": 26,
+      "maxSdk": 28,
+      "defaultAbi": "armeabi-v7a",
+      "summary": "Minimum supported Oreo/Pie release with legacy storage permission flow.",
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86_64"
+      ]
+    }
+  ],
+  "artifacts": {
+    "arm64-v8a": {
+      "abi": "arm64-v8a",
+      "label": "ARM64 (64-bit)",
+      "note": "Modern Android phones (Android 8\u201315, 2017+)",
+      "recommendedAndroidRange": "Android 8.0 \u2013 15 (API 26\u201335)",
+      "minSdk": 26,
+      "filename": "app-arm64-v8a-release.apk",
+      "publicPath": "/release/app-arm64-v8a-release.apk",
+      "downloadPath": "/download?abi=arm64-v8a",
+      "apiDownloadPath": "/api/download?abi=arm64-v8a",
+      "sizeBytes": 19705499,
+      "sizeMb": 18.79,
+      "sha256": "d5ffb001cd048408073a65feca4e573176d5b7d30a6dfa8df9c363cd2244727f"
+    },
+    "armeabi-v7a": {
+      "abi": "armeabi-v7a",
+      "label": "ARMv7 (32-bit)",
+      "note": "Older 32-bit Android hardware",
+      "recommendedAndroidRange": "Android 8.0 \u2013 11 (API 26\u201330)",
+      "minSdk": 26,
+      "filename": "app-armeabi-v7a-release.apk",
+      "publicPath": "/release/app-armeabi-v7a-release.apk",
+      "downloadPath": "/download?abi=armeabi-v7a",
+      "apiDownloadPath": "/api/download?abi=armeabi-v7a",
+      "sizeBytes": 16975415,
+      "sizeMb": 16.19,
+      "sha256": "293c7d7cc35583c754fc969758a749966bb24ea667986238745a3a96686eaeff"
+    },
+    "x86_64": {
+      "abi": "x86_64",
+      "label": "x86_64 (64-bit)",
+      "note": "Android emulators, tablets & Chromebooks",
+      "recommendedAndroidRange": "Android 8.0 \u2013 15 (API 26\u201335)",
+      "minSdk": 26,
+      "filename": "app-x86_64-release.apk",
+      "publicPath": "/release/app-x86_64-release.apk",
+      "downloadPath": "/download?abi=x86_64",
+      "apiDownloadPath": "/api/download?abi=x86_64",
+      "sizeBytes": 21132815,
+      "sizeMb": 20.15,
+      "sha256": "6cb8b0d949ee5c801008cb2f2773931015f98eb49abac2796e36966fc84642df"
+    }
+  }
+}
